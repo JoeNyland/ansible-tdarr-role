@@ -27,6 +27,7 @@
         owner: "{{ tdarr_user }}"
         group: "{{ tdarr_group }}"
         mode: '0755'
+        creates: "{{ tdarr_install_dir }}/server/Tdarr_Server"
       notify: Restart Tdarr
     - name: Create a systemd service file
       template:
