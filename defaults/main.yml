@@ -1,0 +1,7 @@
+---
+tdarr_binary_url: https://storage.tdarr.io/versions/2.58.02/linux_x64/Tdarr_Server.zip
+tdarr_install_dir: /opt/tdarr
+tdarr_user: tdarr
+tdarr_group: tdarr
+tdarr_service_enabled: true
+tdarr_service_state: started

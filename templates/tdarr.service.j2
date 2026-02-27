@@ -1,0 +1,17 @@
+[Unit]
+Description=Tdarr Service
+After=syslog.target network.target
+
+[Service]
+User={{ tdarr_user }}
+Group={{ tdarr_group }}
+Type=simple
+Environment=NODE_EXTRA_CA_CERTS=/etc/ssl/certs/ca-certificates.crt
+WorkingDirectory={{ tdarr_install_dir }}/server
+ExecStart={{ tdarr_install_dir }}/server/Tdarr_Server
+TimeoutStopSec=20
+KillMode=process
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,9 @@
+---
+- name: Reload systemd
+  systemd:
+    daemon_reload: yes
+- name: Restart Tdarr
+  systemd:
+    name: tdarr
+    state: restarted
+  when: tdarr_service_enabled and tdarr_service_state == "started"
