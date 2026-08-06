@@ -1,5 +1,5 @@
 ---
-tdarr_binary_url: https://storage.tdarr.io/versions/2.81.01/linux_x64/Tdarr_Server.zip
+tdarr_binary_url: https://storage.tdarr.io/versions/2.86.01/linux_x64/Tdarr_Server.zip
 tdarr_install_dir: /opt/tdarr
 tdarr_user: tdarr
 tdarr_group: tdarr
